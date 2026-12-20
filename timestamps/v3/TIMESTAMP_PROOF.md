@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-20 13:27:32 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `ed960189794410cc4af2183c3c76e9f752a94c98c6f8c86e31f1ec9fe15f486f`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-20 13:27:26 UTC** (signed by DigiCert, serial `0x16458533CA91986CD3981A99F2B464E1`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-20 13:27 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #980933 at 2026-12-20 13:53:16 UTC** (block hash `00000000000000000000ddc8ce194de66dd1a2ea01b998e54acb027bccdcaddf`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -46,8 +46,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `ed960189794410cc4af2183c3c76e9f752a94c98c6f8c86e31f1ec9fe15f486f`) at **`2026-12-20 13:27:26 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `inversive_distance_maxwell_capacity_v3.pdf.tsr` certifies `inversive_distance_maxwell_capacity_v3.pdf` (SHA-256 `aeb42c892db695f32dfb0df4fd75701dc550a49486487337bd7f8bc05f63d8d8`) at **`2026-12-20 13:27:26 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `ed960189794410cc4af2183c3c76e9f752a94c98c6f8c86e31f1ec9fe15f486f`) — **Pending Bitcoin confirmation — submitted 2026-12-20 13:27 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `inversive_distance_maxwell_capacity_v3.pdf.ots` certifies `inversive_distance_maxwell_capacity_v3.pdf` (SHA-256 `aeb42c892db695f32dfb0df4fd75701dc550a49486487337bd7f8bc05f63d8d8`) — **Pending Bitcoin confirmation — submitted 2026-12-20 13:27 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `ed960189794410cc4af2183c3c76e9f752a94c98c6f8c86e31f1ec9fe15f486f`) — **Confirmed in Bitcoin block #980933 at `2026-12-20 13:53:16 UTC`** (block `00000000000000000000ddc8ce194de66dd1a2ea01b998e54acb027bccdcaddf`).
+- **OpenTimestamps (`.ots`):** `inversive_distance_maxwell_capacity_v3.pdf.ots` certifies `inversive_distance_maxwell_capacity_v3.pdf` (SHA-256 `aeb42c892db695f32dfb0df4fd75701dc550a49486487337bd7f8bc05f63d8d8`) — **Confirmed in Bitcoin block #980933 at `2026-12-20 13:53:16 UTC`** (block `00000000000000000000ddc8ce194de66dd1a2ea01b998e54acb027bccdcaddf`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25451462
