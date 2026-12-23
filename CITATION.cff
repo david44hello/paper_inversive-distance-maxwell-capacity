@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this manuscript, please cite it as below."
 type: article
-title: "Inversive Distance Determines Maxwell Capacity Across All Geometries"
-version: "v3"
-date-released: "2026-12-20"
+title: "Inversive Distance Governs 3D Maxwell Capacity, and Passive Relays Amplify It Arbitrarily"
+version: "v4"
+date-released: 2026-12-23
 doi: "10.5281/zenodo.25162744"
 url: "https://github.com/david44hello/paper_inversive-distance-maxwell-capacity"
 authors:
