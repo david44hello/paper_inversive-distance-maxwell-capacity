@@ -2,7 +2,7 @@
 
 ## Inputs
 
-No theorem has a step of the paper or a theorem that the paper cites as a hypothesis. The project declares no axioms. The hypotheses of the compared theorems are the conditions of the paper: positive radii, disjoint closed balls, `k > 0` (in Theorem 1 `k ≥ 0`), the contact conditions of Theorem 3, bounded and strictly passive materials, positive mass, and a density bound above the mean density.
+No theorem has a step of the paper or a theorem that the paper cites as a hypothesis. The project declares no axioms. The hypotheses of the compared theorems are the conditions of the paper: positive radii, disjoint closed balls, `k > 0` (in Theorem 1 `k ≥ 0`), the contact conditions of Theorem 3 (with globally defined nonnegative C² graph functions, equivalent locally by a cutoff), bounded and strictly passive materials, positive mass, and a density bound above the mean density. The auxiliary differential-operator identification for the self-operator (`selfOp_eq_dyadic_operator`) is stated on smooth currents compactly supported in the interior of the body; Lemma 5.1's norm bound, reciprocity and nonnegative radiated power hold on the full space.
 
 ## Conventions
 

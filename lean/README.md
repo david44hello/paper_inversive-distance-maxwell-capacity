@@ -23,9 +23,9 @@ This folder proves the theorems of the paper as they are stated there.
 - **Theorem 4** (one passive relay): proved in all three parts.
 - **Theorem 5** (networks of relays): proved in both parts.
 - **Theorem 6** (gravity): proved, for general masses and for bounded densities.
-- **Proposition 6.1** (two symbols), **Lemma 5.1** (a bound for the norm of the self-operator, reciprocity, radiated power), **Remark 3.2** (factor `4a/g`) and the **remark after Theorem 3** (two balls, best orientation, parallel square faces): proved. Not in Lean: the last words of that remark, that positive definiteness cannot be dropped.
+- **Proposition 6.1** (two symbols), **Lemma 5.1** (a bound for the norm of the self-operator, reciprocity, radiated power on the full space; the auxiliary differential-operator identification `selfOp_eq_dyadic_operator` is proved on smooth currents compactly supported in the interior of the body), **Remark 3.2** (factor `4a/g`) and the **remark after Theorem 3** (two balls, best orientation, parallel square faces): proved. Not in Lean: the last words of that remark, that positive definiteness cannot be dropped.
 
-No step of the paper and no theorem that it cites is a hypothesis. The hypotheses are the conditions of the theorems themselves. All proofs use only Lean's three standard axioms.
+No step of the paper and no theorem that it cites is a hypothesis. The hypotheses are the conditions of the theorems themselves, with the auxiliary differential-operator identification for the self-operator (`selfOp_eq_dyadic_operator`) restricted to smooth currents compactly supported in the interior of the body (and Theorem 3 stated for globally defined nonnegative C² graph functions, which agrees locally by a cutoff). All proofs use only Lean's three standard axioms.
 
 The one file with open proofs is `RegistryChallenge.lean`. It states the 20 compared theorems for an independent check with `lake comparator`. The scope of each statement is in `CLAIM_MAP.tsv` and [AUDIT_NOTES.md](AUDIT_NOTES.md). Start with [WHAT_TO_READ.md](WHAT_TO_READ.md).
 
